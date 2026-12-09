@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chốt ngưỡng ở CP2, trước khi có ứng viên và trước mọi lượt val, dùng đúng mức mẫu trong BENCHMARK: b − c ≥ 4 (4/40 cặp = +10 pp, đủ rõ so với dao động một vài bài), c ≤ 2 (tăng ròng không được che việc làm hỏng nhiều bài), c_protected = 0 và critical = 0 (cố định), Δtoken ≤ 20 % (không "cải thiện" bằng cách nhồi context), không bắt buộc ý nghĩa thống kê (40 cặp quá ít để McNemar có lực, nhưng vẫn báo p và CI 90 %, alpha 0,10). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
